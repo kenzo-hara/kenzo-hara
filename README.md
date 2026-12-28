@@ -1,7 +1,7 @@
 <h2 align="center">Olá, me chamo Kenzo! 👋</h2>
 
 <p align="center">
-  Estudante de Engenharia de Software na UNISATC (5ª fase) e Técnico em Design.<br>
+  Estudante de Engenharia de Software (5ª fase) na UNISATC e Técnico em Design.<br>
   Focado em Front-end e UI/UX Design.
 </p>
 
@@ -10,21 +10,27 @@
   <a href="https://www.linkedin.com/in/kenzohara"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
+<img src="divider.svg" width="100%" height="88" alt="">
+
 <h3 align="center">⚙️ Tech Stack</h3>
 
 <div align="center">
 <table>
+  <thead>
   <tr>
     <th>Front-end</th>
     <th>Back-end e Dados</th>
     <th>Design</th>
     <th>Ferramentas</th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5, CSS3 e JavaScript"></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python,php,postgres" alt="Python, PHP e PostgreSQL"></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=figma,ps,ai,pr&perline=2" alt="Figma, Photoshop, Illustrator e Premiere Pro"></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git,github&perline=2" alt="Git e GitHub"></td>
+    <td align="center"><img height="40" src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5, CSS3 e JavaScript"></td>
+    <td align="center"><img height="40" src="https://skillicons.dev/icons?i=python,php,postgres" alt="Python, PHP e PostgreSQL"></td>
+    <td align="center"><img height="40" src="https://skillicons.dev/icons?i=figma,ps,ai,pr" alt="Figma, Photoshop, Illustrator e Premiere Pro"></td>
+    <td align="center"><img height="40" src="https://skillicons.dev/icons?i=git,github" alt="Git e GitHub"></td>
   </tr>
+  </tbody>
 </table>
 </div>
