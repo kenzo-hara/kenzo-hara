@@ -1,16 +1,30 @@
-## Hi there 👋
+<h2 align="center">Olá, me chamo Kenzo! 👋</h2>
 
-<!--
-**kenzo-hara/kenzo-hara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudante de Engenharia de Software (5ª fase) na UNISATC e Técnico em Design.<br>
+  Focado em Front-end e UI/UX Design.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:kenzohara.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/kenzohara"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">⚙️ Tech Stack</h3>
+
+<div align="center">
+<table>
+  <tr>
+    <th>Front-end</th>
+    <th>Back-end e Dados</th>
+    <th>Design</th>
+    <th>Ferramentas</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5, CSS3 e JavaScript"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python,php,postgres" alt="Python, PHP e PostgreSQL"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=figma,ps,ai,pr&perline=2" alt="Figma, Photoshop, Illustrator e Premiere Pro"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github&perline=2" alt="Git e GitHub"></td>
+  </tr>
+</table>
+</div>
