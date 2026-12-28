@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:kenzohara.contact@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kenzohara.contact@gmail.com&su=Contato%20pelo%20GitHub"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Enviar e-mail pelo Gmail"></a>
   <a href="https://www.linkedin.com/in/kenzohara"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
