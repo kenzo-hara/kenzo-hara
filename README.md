@@ -19,7 +19,7 @@
   <thead>
   <tr>
     <th>Front-end</th>
-    <th>Back-end e Dados</th>
+    <th>Back-end e Banco de Dados</th>
     <th>Design</th>
     <th>Ferramentas</th>
   </tr>
