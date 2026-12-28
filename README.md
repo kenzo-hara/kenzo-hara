@@ -2,7 +2,7 @@
 
 <p align="center">
   Estudante de Engenharia de Software (5ª fase) na UNISATC e Técnico em Design.<br>
-  Focado em Front-end e UI/UX Design.
+  Com foco em Front-end e UI/UX Design.
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/kenzohara"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-<img src="divider.svg" width="100%" height="88" alt="">
+<img src="divider.svg" width="100%" height="32" alt="">
 
 <h3 align="center">⚙️ Tech Stack</h3>
 
