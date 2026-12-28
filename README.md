@@ -1,7 +1,7 @@
 <h2 align="center">Olá, me chamo Kenzo! 👋</h2>
 
 <p align="center">
-  Estudante de Engenharia de Software (5ª fase) na UNISATC e Técnico em Design.<br>
+  Estudante de Engenharia de Software na UNISATC (5ª fase) e Técnico em Design.<br>
   Focado em Front-end e UI/UX Design.
 </p>
 
